@@ -1,0 +1,56 @@
+# -----------------------------------------------------------------------------
+# Shift-JISとUTF-8が混在するレガシープロジェクト向けの .gitattributes 設定例
+# -----------------------------------------------------------------------------
+#
+# このファイルをプロジェクトのルートディレクトリに`.gitattributes`として配置し、
+# `git config`で `diff.sjis-safe.textconv` ドライバを事前に設定しておくことで、
+# `git diff` 実行時に文字コードが自動判別され、文字化けを防ぎます。
+#
+
+# --- Webフロントエンド関連 ---
+
+# HTML / テンプレートエンジン
+*.html diff=sjis-safe
+*.htm diff=sjis-safe
+*.ejs diff=sjis-safe
+*.pug diff=sjis-safe
+*.haml diff=sjis-safe
+
+# CSS / プリプロセッサ
+*.css diff=sjis-safe
+*.scss diff=sjis-safe
+*.sass diff=sjis-safe
+*.less diff=sjis-safe
+*.styl diff=sjis-safe
+
+# JavaScript / プリプロセッサ
+*.js diff=sjis-safe
+*.coffee diff=sjis-safe
+*.ts diff=sjis-safe
+
+# --- サーバサイド関連 ---
+
+# サーバサイドスクリプト
+*.cgi diff=sjis-safe
+*.pl diff=sjis-safe
+*.php diff=sjis-safe
+*.asp diff=sjis-safe
+*.aspx diff=sjis-safe
+
+# 設定ファイル
+*.conf diff=sjis-safe
+*.ini diff=sjis-safe
+*.config diff=sjis-safe
+
+# --- データファイルやログ ---
+*.csv diff=sjis-safe
+*.tsv diff=sjis-safe
+*.txt diff=sjis-safe
+*.log diff=sjis-safe
+*.json diff=sjis-safe
+*.xml diff=sjis-safe
+
+# --- その他 ---
+
+# Windowsバッチファイル
+*.bat diff=sjis-safe
